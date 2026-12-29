@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1c2c; }
+body {
+  min-height: 100vh; display: grid; place-items: center;
+  font-family: Georgia, "Times New Roman", serif; color: #eaf4fb;
+  background: radial-gradient(1200px 700px at 50% 30%, #173a55 0%, #0b1c2c 70%);
+}
+#wrap { position: relative; width: min(1280px, 100vw); }
+canvas {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.14);
+  cursor: crosshair; touch-action: none; user-select: none;
+}
+#fallback { display: none; text-align: center; }
+noscript + #fallback { display: block; }
